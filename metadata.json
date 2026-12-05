@@ -1,0 +1,6 @@
+{
+  "name": "RoadLens AI",
+  "description": "US Accident Severity Intelligence Platform — Phase 1 ML Engineering Pipeline, Colab Notebook, and FastAPI Integration Contract",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
